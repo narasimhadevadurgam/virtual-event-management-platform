@@ -1,0 +1,26 @@
+{
+  "name": "virtual-event-management-platform",
+  "version": "1.0.0",
+  "description": "Backend system for a virtual event management platform with user auth, event scheduling, and participant management",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js",
+    "test": "tap test/*.js --disable-coverage"
+  },
+  "author": "Narasimha Devadurgam",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "bcryptjs": "^3.0.3",
+    "jsonwebtoken": "^9.0.3",
+    "nodemailer": "^6.9.7"
+  },
+  "devDependencies": {
+    "supertest": "^6.3.4",
+    "tap": "^18.6.1"
+  },
+  "engines": {
+    "node": ">= 18.0.0"
+  }
+}
